@@ -1,1 +1,2 @@
-host: 'dev.local'
+host = 'prod.server.com'
+
