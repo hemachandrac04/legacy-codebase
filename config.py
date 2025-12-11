@@ -1,1 +1,1 @@
-host = 'local host'
+host: 'dev.local'
