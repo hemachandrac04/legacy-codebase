@@ -1,1 +1,1 @@
-host = 'local host'
+host = 'prod.server.com'
